@@ -28,12 +28,12 @@ Engineering background that keeps strategy realistic: PHP, Laravel, TypeScript, 
 ## Selected work
 
 - **Digital banking platform**: core banking, web and mobile banking and agent tools for a microbank
-- **USSD banking & mobile money** (`*778#`): banking for customers without smartphones or data
+- **USSD banking & mobile money** (`*228#`): banking for customers without smartphones or data
 - **Interbank payments**: RTGS and ACH integration with Banco de Moçambique
 - **Fraud & AML monitoring**, **KYC**, **credit scoring** and **microcredit** platforms
 - **Field Force Platform**: field operations for a mobile-money agent network
 - **eKuSchool**: academic management for schools and universities, with portals for teachers, students and guardians
-- **MaeBiz**: a super app for mothers balancing family, work and business
+- **MaeBiz**: a super app for mothers; I led new features, the iOS launch and management of the existing product
 - **Youth Games access control & results** for the regional games in Maputo, December 2026
 - **[eKuEvents](https://maizergomes.ekutiva.co.mz/ekuevents/)**: badges, event services, live results and a public website
 - **[Colour Hunt](https://maizergomes.ekutiva.co.mz/colour-hunt/)**: a colour and word game for children and families
@@ -76,12 +76,12 @@ Base de engenharia que mantém a estratégia realista: PHP, Laravel, TypeScript,
 ### Trabalho escolhido
 
 - **Plataforma bancária digital**: banca de base, banca web e móvel e ferramentas para agentes
-- **Banca USSD e dinheiro móvel** (`*778#`): serviços bancários para clientes sem smartphone nem dados
+- **Banca USSD e dinheiro móvel** (`*228#`): serviços bancários para clientes sem smartphone nem dados
 - **Pagamentos interbancários**: integração RTGS e ACH com o Banco de Moçambique
 - Plataformas de **monitorização de fraude e AML**, **KYC**, **scoring de crédito** e **microcrédito**
 - **Plataforma de Força de Campo**: operações de campo para uma rede de agentes de dinheiro móvel
 - **eKuSchool**: gestão académica para escolas e universidades, com portais para docentes, estudantes e encarregados
-- **MaeBiz**: uma super app para mães que equilibram família, trabalho e negócio
+- **MaeBiz**: uma super app para mães; liderei novas funcionalidades, o lançamento em iOS e a gestão de um produto já existente
 - **Controlo de acessos e resultados dos Jogos da Juventude** regionais em Maputo, Dezembro de 2026
 - **[eKuEvents](https://maizergomes.ekutiva.co.mz/ekuevents/)**: crachás, serviços de eventos, resultados ao vivo e site público
 - **[Colour Hunt](https://maizergomes.ekutiva.co.mz/colour-hunt/)**: um jogo de cores e palavras para crianças e famílias

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scripts de Operações e IA · Maizer Gomes</title>
+<meta name="description" content="Uma caixa de ferramentas de terminal para operar infra-estrutura e trabalhar com assistentes de IA.">
+<style>*{box-sizing:border-box}body{margin:0;background:#f4f4f1;color:#111;font:17px/1.6 system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}header{background:#0000a8;color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:12px}header a{color:#fff}
+button{font:inherit;border:2px solid #fff;background:none;color:#fff;padding:2px 12px;cursor:pointer}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:56px 0 16px}.lead{font-size:21px;color:#444;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:36px 0}
+.box{background:#fff;border:2px solid #111;border-top:8px solid #0000a8;padding:20px}.box h2{font-size:20px;margin:0 0 8px}.box p{margin:0}
+.note{color:#555}.button{display:inline-block;background:#111;color:#fff;padding:12px 22px;margin:8px 12px 8px 0;font-weight:700;text-decoration:none}
+.button.soon{background:#fff;color:#555;border:2px dashed #777}footer{margin-top:56px;padding:28px 0;border-top:2px solid #111}</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../../#projects" data-en="← Maizer Gomes">← Maizer Gomes</a><button id="lang" type="button">English</button></div></header>
+<main class="wrap">
+<h1 data-en="Ops &amp; AI Scripts">Scripts de Operações e IA</h1>
+<p class="lead" data-en="A terminal toolbox for running infrastructure and working with AI assistants.">Uma caixa de ferramentas de terminal para operar infra-estrutura e trabalhar com assistentes de IA.</p>
+<div class="grid"><div class="box"><h2 data-en="Pick an assistant">Escolher o assistente</h2><p data-en="A menu that detects installed AI tools and remembers your favourite per folder.">Um menu que detecta as ferramentas de IA instaladas e lembra a preferida de cada pasta.</p></div><div class="box"><h2 data-en="Usage and cost">Uso e custo</h2><p data-en="A terminal dashboard of consumption and cost.">Um painel de terminal com o consumo e o custo.</p></div><div class="box"><h2 data-en="DNS failover">Comutação de DNS</h2><p data-en="Moves traffic on Cloudflare when a link fails, leaving protected records alone.">Muda o tráfego na Cloudflare quando uma ligação falha, sem tocar nos registos protegidos.</p></div><div class="box"><h2 data-en="Uptime">Disponibilidade</h2><p data-en="A simple monitor that tells you when a service stops answering.">Um monitor simples que avisa quando um serviço deixa de responder.</p></div></div>
+<p class="note" data-en="A personal open-source project.">Projecto pessoal de código aberto.</p>
+<a class="button" href="https://github.com/MaizerGomes/ai-scripts" target="_blank" rel="noopener" data-en="See the code on GitHub">Ver o código no GitHub</a>
+</main>
+<footer><div class="wrap">© 2026 Maizer Gomes · <a href="https://www.linkedin.com/in/maizergomes" target="_blank" rel="noopener">LinkedIn</a></div></footer>
+<script>const n=[...document.querySelectorAll('[data-en]')];n.forEach(e=>e.dataset.pt=e.textContent);
+const b=document.getElementById('lang');function show(l){document.documentElement.lang=l;n.forEach(e=>e.textContent=e.dataset[l]);b.textContent=l==='pt'?'English':'Português'}
+b.onclick=()=>{const l=document.documentElement.lang==='pt'?'en':'pt';localStorage.setItem('lang',l);show(l)};
+if(localStorage.getItem('lang')==='en')show('en');</script>
+</body>
+</html>

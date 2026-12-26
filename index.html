@@ -139,7 +139,7 @@ td:first-child{color:var(--bx-accent);font:22px/1.3 var(--bx-font-ui);letter-spa
 .grid article[hidden]{display:none}
 .kv{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .fun{margin:0;padding:0;list-style:none}.fun li{padding:3px 0}.fun li::before{content:"* ";color:var(--bx-accent)}
-a.chip{text-decoration:none;color:var(--bx-fg)}a.chip:hover{background:var(--bx-select);color:var(--bx-select-ink)}
+.chip.soon{border-style:dashed;opacity:.65}.stores{margin:0 0 10px}a.chip{text-decoration:none;color:var(--bx-fg)}a.chip:hover{background:var(--bx-select);color:var(--bx-select-ink)}
 .clock{font-family:var(--bx-font-data);font-size:.75em;letter-spacing:0}
 /* boot / POST screen */
 #boot{position:fixed;inset:0;z-index:50;display:none;padding:28px;background:#000;color:#AAAAAA;font:22px/1.35 VT323,"Courier New",monospace;cursor:pointer;overflow:auto}
@@ -274,26 +274,32 @@ a.chip{text-decoration:none;color:var(--bx-fg)}a.chip:hover{background:var(--bx-
           <article class="card" data-c="banking" aria-labelledby="p1">
             <h3 id="p1" data-pt="Plataforma Bancária Thembani Digital">Thembani Digital Banking Platform</h3>
             <p data-pt="Liderei a entrega tecnológica de um microbanco digital: banca de base, banca web e móvel e ferramentas para agentes. Os clientes abrem conta, poupam, pedem crédito e pagam sem ir a um balcão.">Led technology delivery for a digital-first microbank: core banking, web and mobile banking, and tools for agents. Customers open accounts, save, borrow and pay without visiting a branch.</p>
+            <p><a href="https://thembanidigital.co.mz" data-pt="Visitar thembanidigital.co.mz" target="_blank" rel="noopener">Visit thembanidigital.co.mz</a></p>
+            <div class="chips stores"><a class="chip" href="https://play.google.com/store/apps/details?id=com.thembanidigital.thembanidigital" target="_blank" rel="noopener">Google Play ↗</a><a class="chip" href="https://apps.apple.com/mz/app/thembani-digital/id6758335473" target="_blank" rel="noopener">App Store ↗</a></div>
             <ul class="tags"><li class="chip" data-pt="Banco digital">Digital bank</li><li class="chip" data-pt="Banca por agentes">Agent banking</li><li class="chip" data-pt="Entrega">Delivery</li></ul>
           </article>
           <article class="card" data-c="banking" aria-labelledby="p2">
             <h3 id="p2" data-pt="Banca USSD e Dinheiro Móvel">USSD Banking & Mobile Money</h3>
-            <p data-pt="Liderei o canal bancário &lt;code&gt;*778#&lt;/code&gt; e as integrações de dinheiro móvel, para que clientes sem smartphone nem dados consultem saldos, recarreguem, transfiram, paguem contas e peçam crédito. Um só serviço funciona com três operadoras.">Led the <code>*778#</code> banking channel and the mobile money integrations, so customers without a smartphone or data can check balances, top up, transfer, pay bills and request loans. One service works across three operators.</p>
+            <p data-pt="Liderei o canal bancário &lt;code&gt;*228#&lt;/code&gt; e as integrações de dinheiro móvel, para que clientes sem smartphone nem dados consultem saldos, recarreguem, transfiram, paguem contas e peçam crédito. Um só serviço funciona com três operadoras.">Led the <code>*228#</code> banking channel and the mobile money integrations, so customers without a smartphone or data can check balances, top up, transfer, pay bills and request loans. One service works across three operators.</p>
             <ul class="tags"><li class="chip" data-pt="Inclusão">Inclusion</li><li class="chip" data-pt="Três operadoras">Three operators</li><li class="chip" data-pt="Dinheiro móvel">Mobile money</li></ul>
           </article>
           <article class="card" data-c="banking" aria-labelledby="p3">
             <h3 id="p3" data-pt="Integração de Pagamentos Interbancários">Interbank Payments Integration</h3>
             <p data-pt="Liderei a integração e coordenei os testes de aceitação de pagamentos RTGS e ACH com o Banco de Moçambique e as instituições participantes, incluindo as mensagens ISO 20022, rejeições e devoluções.">Led the integration and coordinated user acceptance testing for RTGS and ACH payments with Banco de Moçambique and participating institutions, including the ISO 20022 messages, rejections and returns.</p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/projects/interbank-payments/" data-pt="Saber mais" target="_blank" rel="noopener">Learn more</a></p>
             <ul class="tags"><li class="chip" data-pt="Regulador">Regulator</li><li class="chip" data-pt="RTGS · ACH">RTGS · ACH</li><li class="chip" data-pt="ISO 20022">ISO 20022</li></ul>
           </article>
           <article class="card" data-c="banking" aria-labelledby="p4">
             <h3 id="p4" data-pt="Monitorização de Fraude e Branqueamento">Fraud & AML Monitoring</h3>
             <p data-pt="Um serviço de monitorização que avalia a actividade de clientes e agentes segundo 56 regras e verifica nomes em listas de sanções e de pessoas politicamente expostas. Cada regra começa em modo sombra e está ligada à sua base legal, para que a conformidade perceba porque se tomou uma decisão.">A monitoring service that scores customer and agent activity against 56 rules and screens names against sanctions and politically-exposed-person lists. Every rule starts in shadow mode and is tied to its legal basis, so compliance can trace why a decision was made.</p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/projects/fraud-aml-monitoring/" data-pt="Saber mais" target="_blank" rel="noopener">Learn more</a></p>
             <ul class="tags"><li class="chip" data-pt="Conformidade">Compliance</li><li class="chip" data-pt="Risco">Risk</li><li class="chip" data-pt="AML">AML</li></ul>
           </article>
           <article class="card" data-c="banking" aria-labelledby="p5">
             <h3 id="p5" data-pt="Plataforma de Força de Campo">Field Force Platform</h3>
             <p data-pt="Operações de campo para uma rede de agentes de dinheiro móvel. Os promotores seguem planos diários, visitam agentes, registam presença por localização e abrem contas de clientes, mesmo sem rede. Os supervisores revêem cada registo e os administradores acompanham as metas num só painel.">Field operations for a mobile-money agent network. Promoters follow daily plans, visit agents, check in by location and onboard customers, even offline. Supervisors review every record and admins follow targets on one dashboard.</p><p data-pt="Um resultado só conta depois de o operador o confirmar, por isso os relatórios e os incentivos assentam em números reconciliados.">A result counts only after the operator confirms it, so reports and incentives rest on reconciled numbers.</p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/projects/field-force/" data-pt="Saber mais" target="_blank" rel="noopener">Learn more</a></p>
+            <div class="chips stores"><span class="chip soon" data-pt="Google Play: em breve">Google Play: coming soon</span><span class="chip soon" data-pt="App Store: em breve">App Store: coming soon</span></div>
             <ul class="tags"><li class="chip" data-pt="Operações">Operations</li><li class="chip" data-pt="Funciona sem rede">Offline-first</li><li class="chip" data-pt="Reconciliação">Reconciliation</li></ul>
           </article>
           <article class="card" data-c="banking" aria-labelledby="p6">
@@ -304,6 +310,7 @@ a.chip{text-decoration:none;color:var(--bx-fg)}a.chip:hover{background:var(--bx-
           <article class="card" data-c="banking" aria-labelledby="p7">
             <h3 id="p7" data-pt="Serviço de KYC por Rosto e Documento">KYC Face & Document Service</h3>
             <p data-pt="Verificação remota de clientes: comparação facial, extracção de dados de documentos de identificação moçambicanos e verificações cruzadas, para abrir contas digitalmente com um registo seguro.">Remote customer verification: face matching, data extraction from Mozambican identity documents and cross-checks, so accounts can be opened digitally with a secure trail.</p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/projects/kyc-verification/" data-pt="Saber mais" target="_blank" rel="noopener">Learn more</a></p>
             <ul class="tags"><li class="chip" data-pt="Abertura de conta">Onboarding</li><li class="chip" data-pt="Identidade">Identity</li></ul>
           </article>
           <article class="card" data-c="banking" aria-labelledby="p8">
@@ -314,6 +321,7 @@ a.chip{text-decoration:none;color:var(--bx-fg)}a.chip:hover{background:var(--bx-
           <article class="card" data-c="banking" aria-labelledby="p9">
             <h3 id="p9" data-pt="Monitor de Operações">Operations Monitor</h3>
             <p data-pt="Uma aplicação Android para a equipa de operações acompanhar a plataforma em tempo real, tratar itens interbancários pendentes e rever fluxos de trabalho, com as mesmas permissões do back office.">An Android app for the operations team to watch the platform in real time, act on stuck interbank items and review workflows, with the same permissions as the back office.</p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/projects/operations-monitor/" data-pt="Saber mais" target="_blank" rel="noopener">Learn more</a></p>
             <ul class="tags"><li class="chip" data-pt="Operações">Operations</li><li class="chip" data-pt="Móvel">Mobile</li></ul>
           </article>
           <article class="card" data-c="banking" aria-labelledby="p10">
@@ -324,11 +332,14 @@ a.chip{text-decoration:none;color:var(--bx-fg)}a.chip:hover{background:var(--bx-
           <article class="card" data-c="banking" aria-labelledby="p11">
             <h3 id="p11" data-pt="Quick-e-pay">Quick-e-pay</h3>
             <p data-pt="Uma plataforma de pagamentos online da eKutiva Solutions, em desenvolvimento.">An online payments gateway from eKutiva Solutions, currently in development.</p>
+            <p><a href="https://quickepay.co.mz" data-pt="Visitar quickepay.co.mz" target="_blank" rel="noopener">Visit quickepay.co.mz</a></p>
             <ul class="tags"><li class="chip" data-pt="Pagamentos">Payments</li><li class="chip" data-pt="Em desenvolvimento">In development</li></ul>
           </article>
           <article class="card" data-c="education" aria-labelledby="p12">
             <h3 id="p12" data-pt="eKuSchool">eKuSchool</h3>
             <p data-pt="Uma plataforma de gestão académica para escolas e universidades: inscrições, notas, assiduidade e horários, salários, facturação em várias moedas e gestão de património. Docentes, estudantes e encarregados têm cada um o seu portal, em português e inglês.">An academic management platform for schools and universities: enrolment, grades, attendance and timetables, payroll, multi-currency invoicing and asset management. Teachers, students and guardians each have their own portal, in Portuguese and English.</p><p data-pt="A segurança vem incluída (chaves de acesso, códigos de autenticação, entrada social) e traz sistema de design próprio e manuais de utilizador para cada perfil.">Security is built in (passkeys, authenticator codes, social sign-in), and it ships with its own design system and user manuals for every role.</p>
+            <p><a href="https://ekuschool.ekutivasolutions.co.mz" data-pt="Visitar eKuSchool" target="_blank" rel="noopener">Visit eKuSchool</a></p>
+            <div class="chips stores"><span class="chip soon" data-pt="Google Play: em breve">Google Play: coming soon</span><a class="chip" href="https://apps.apple.com/mz/app/ekuschool/id6767325229" target="_blank" rel="noopener">App Store ↗</a></div>
             <ul class="tags"><li class="chip" data-pt="Produto">Product</li><li class="chip" data-pt="Educação">Education</li><li class="chip" data-pt="Liderado pelo fundador">Founder-led</li></ul>
           </article>
           <article class="card" data-c="education" aria-labelledby="p13">
@@ -339,43 +350,51 @@ a.chip{text-decoration:none;color:var(--bx-fg)}a.chip:hover{background:var(--bx-
           <article class="card" data-c="education" aria-labelledby="p21">
             <h3 id="p21" data-pt="Colour Hunt">Colour Hunt</h3>
             <p data-pt="Um jogo de cores, palavras e brincadeiras para crianças e famílias: o telemóvel vira uma caça às cores com a câmara, jogos de fala e um quadro de conversa. Sem anúncios, contas ou rastreio. Em preparação para testes.">A colour, word and play game for children and families: the phone becomes a camera colour hunt, with speech games and a talking board. No ads, accounts or tracking. Being prepared for testing.</p>
-            <p><a href="https://maizergomes.ekutiva.co.mz/colour-hunt/" data-pt="Ver o Colour Hunt">See Colour Hunt</a></p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/colour-hunt/" data-pt="Ver o Colour Hunt" target="_blank" rel="noopener">See Colour Hunt</a></p>
+            <div class="chips stores"><span class="chip soon" data-pt="Google Play: em breve">Google Play: coming soon</span><span class="chip soon" data-pt="App Store: em breve">App Store: coming soon</span></div>
             <ul class="tags"><li class="chip" data-pt="Móvel">Mobile</li><li class="chip" data-pt="Crianças">Children</li><li class="chip" data-pt="Em testes">In testing</li></ul>
           </article>
           <article class="card" data-c="events" aria-labelledby="p20">
             <h3 id="p20" data-pt="eKuEvents">eKuEvents</h3>
             <p data-pt="Um produto da eKutiva Solutions para eventos: crachás e controlo de serviços no terreno, painel de gestão, site público ao vivo e publicação nas redes sociais. Estreou-se nos Jogos da Juventude em Maputo.">An eKutiva Solutions product for events: badges and service control in the field, a management panel, a live public website and social media posting. It started with the Youth Games in Maputo.</p>
-            <p><a href="https://maizergomes.ekutiva.co.mz/ekuevents/" data-pt="Ver o eKuEvents">See eKuEvents</a></p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/ekuevents/" data-pt="Ver o eKuEvents" target="_blank" rel="noopener">See eKuEvents</a></p>
             <ul class="tags"><li class="chip" data-pt="Produto">Product</li><li class="chip" data-pt="Eventos">Events</li></ul>
           </article>
           <article class="card" data-c="events" aria-labelledby="p14">
             <h3 id="p14" data-pt="Controlo de Acessos e Resultados dos Jogos da Juventude">Youth Games Access Control & Results</h3>
             <p data-pt="Construído para os jogos regionais da juventude em Maputo (3 a 13 de Dezembro de 2026). Leitores portáteis validam credenciais para refeições, gelo e lavandaria, por câmara ou NFC. Uma plataforma de resultados com aprovação por duas pessoas e quadros de medalhas automáticos alimenta um site público bilingue.">Built for the regional youth games in Maputo (3 to 13 December 2026). Handheld scanners check badges for meals, ice and laundry, by camera or NFC. A results platform with two-person approval and automatic medal tables feeds a public bilingual website.</p>
+            <p><a href="https://auscregion5maputo2026.co.mz" data-pt="Visitar o site dos Jogos" target="_blank" rel="noopener">Visit the Games website</a></p>
             <ul class="tags"><li class="chip" data-pt="Evento ao vivo">Live event</li><li class="chip" data-pt="NFC e QR">NFC and QR</li><li class="chip" data-pt="Bilingue">Bilingual</li></ul>
           </article>
           <article class="card" data-c="business" aria-labelledby="p15">
             <h3 id="p15" data-pt="MaeBiz">MaeBiz</h3>
-            <p data-pt="Uma “super app” para mães que equilibram família, trabalho e negócio. Uma só aplicação cobre a casa (família e trabalhadores domésticos, tarefas, listas de compras, inventário, orçamento familiar), ferramentas para pequenos negócios (documentos, fornecedores, clientes, projectos e orçamentos) e um centro de informação com notícias, livros digitais e podcasts.">A “super app” for mothers who balance family, work and business. One app covers the household (family members and domestic staff, tasks, shopping lists, inventory, family budget), small-business tools (documents, suppliers, clients, projects and budgets) and an information hub with news, e-books and podcasts.</p><p data-pt="Cuida também da saúde, com registo do ciclo e da gravidez, assistente de saúde com IA, consultas e conversa com médicos, e oferece um mercado, receitas e planos de refeições. Entregue de ponta a ponta a um cliente: apps iOS e Android, servidor, painel de administração, serviços de IA e uma página bilingue.">It also looks after health, with cycle and pregnancy tracking, an AI health assistant, doctor consultations and chat, and offers a marketplace, recipes and meal plans. Delivered end to end for a client: iOS and Android apps, back end, admin dashboard, AI services and a bilingual landing page.</p>
+            <p data-pt="Uma “super app” para mães que equilibram família, trabalho e negócio: casa, pequenos negócios, saúde e um mercado. Juntei-me a um produto já existente para liderar novas funcionalidades, o lançamento em iOS e a gestão do dia-a-dia.">A “super app” for mothers who balance family, work and business: household, small-business tools, health and a marketplace. I joined the existing product to lead new features, its launch on iOS and its day-to-day management.</p>
+            <p><a href="https://maebiz.co.mz" data-pt="Visitar maebiz.co.mz" target="_blank" rel="noopener">Visit maebiz.co.mz</a></p>
+            <div class="chips stores"><a class="chip" href="https://play.google.com/store/apps/details?id=com.maebiz" target="_blank" rel="noopener">Google Play ↗</a><a class="chip" href="https://apps.apple.com/mz/app/m%C3%A3ebiz/id6753064437" target="_blank" rel="noopener">App Store ↗</a></div>
             <ul class="tags"><li class="chip" data-pt="Super app">Super app</li><li class="chip" data-pt="Saúde da mulher">Women’s health</li><li class="chip" data-pt="Pequenos negócios">Small business</li><li class="chip" data-pt="IA">AI</li></ul>
           </article>
           <article class="card" data-c="business" aria-labelledby="p16">
             <h3 id="p16" data-pt="Sistema de rastreio de encomendas">Parcel tracking system</h3>
             <p data-pt="Um sistema web para uma empresa de logística: encomendas com números de rastreio e códigos QR, histórico de estados, registos de actividade, acesso por perfil e uma página pública de rastreio para os clientes.">A web system for a logistics company: shipments with tracking numbers and QR codes, status history, activity logs, role-based access and a public tracking page for customers.</p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/projects/parcel-tracking/" data-pt="Saber mais" target="_blank" rel="noopener">Learn more</a></p>
             <ul class="tags"><li class="chip" data-pt="Logística">Logistics</li><li class="chip" data-pt="Trabalho para cliente">Client work</li></ul>
           </article>
           <article class="card" data-c="tools" aria-labelledby="p17">
             <h3 id="p17" data-pt="madzi-cli">madzi-cli</h3>
             <p data-pt="Uma aplicação de terminal de código aberto para gerir facturas de água pós-pagas em Moçambique: encontrar facturas por pagar, descarregar recibos, pagar com M-Pesa e enviar recibos por email. Instala-se com Homebrew.">An open-source terminal app to manage postpaid water invoices in Mozambique: find unpaid invoices, download receipts, pay with M-Pesa and email receipts. Installable with Homebrew.</p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/madzi-cli/" data-pt="Ver o madzi-cli" target="_blank" rel="noopener">See madzi-cli</a></p>
             <ul class="tags"><li class="chip" data-pt="Código aberto">Open source</li><li class="chip" data-pt="M-Pesa">M-Pesa</li></ul>
           </article>
           <article class="card" data-c="tools" aria-labelledby="p18">
             <h3 id="p18" data-pt="Magic Adventure">Magic Adventure</h3>
             <p data-pt="Um jogo de aventura de terminal com mundo aberto, combate por turnos, missões online em grupo e um assistente de IA no jogo. Sim, é por diversão.">A terminal role-playing game with an open world, turn-based combat, online party quests and an in-game AI helper. Yes, it is for fun.</p>
+            <p><a href="https://github.com/MaizerGomes/magicadvanture" data-pt="Ver no GitHub" target="_blank" rel="noopener">See on GitHub</a></p>
             <ul class="tags"><li class="chip" data-pt="Projecto pessoal">Side project</li><li class="chip" data-pt="Multijogador">Multiplayer</li></ul>
           </article>
           <article class="card" data-c="tools" aria-labelledby="p19">
             <h3 id="p19" data-pt="Scripts de operações e IA">Ops & AI scripts</h3>
             <p data-pt="Uma caixa de ferramentas pessoal para operar infra-estrutura e trabalhar com ferramentas de IA: comutação de DNS na Cloudflare em caso de falha, monitor de disponibilidade, controlo do uso e custo de IA e manutenção de máquinas virtuais.">A personal toolbox of utilities for running infrastructure and working with AI tools: a Cloudflare DNS failover switch, an uptime monitor, AI usage and cost tracking and virtual-machine housekeeping.</p>
+            <p><a href="https://maizergomes.ekutiva.co.mz/projects/ops-ai-scripts/" data-pt="Saber mais" target="_blank" rel="noopener">Learn more</a></p>
             <ul class="tags"><li class="chip" data-pt="Automação">Automation</li><li class="chip" data-pt="Contingência">Failover</li></ul>
           </article>
         </div>
@@ -409,10 +428,10 @@ a.chip{text-decoration:none;color:var(--bx-fg)}a.chip:hover{background:var(--bx-
     <section class="card" id="contact" aria-labelledby="h-contact">
       <h2 id="h-contact" data-pt="Contacto">Contact</h2>
       <ul class="contact">
-        <li><b data-pt="Website">Website</b><a href="https://maizergomes.ekutiva.co.mz">maizergomes.ekutiva.co.mz</a></li>
-        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/maizergomes">linkedin.com/in/maizergomes</a></li>
-        <li><b>GitHub</b><a href="https://github.com/MaizerGomes">github.com/MaizerGomes</a></li>
-        <li><b>Blog</b><a href="https://blog.ekutivasolutions.co.mz">blog.ekutivasolutions.co.mz</a></li>
+        <li><b data-pt="Website">Website</b><a href="https://maizergomes.ekutiva.co.mz" target="_blank" rel="noopener">maizergomes.ekutiva.co.mz</a></li>
+        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/maizergomes" target="_blank" rel="noopener">linkedin.com/in/maizergomes</a></li>
+        <li><b>GitHub</b><a href="https://github.com/MaizerGomes" target="_blank" rel="noopener">github.com/MaizerGomes</a></li>
+        <li><b>Blog</b><a href="https://blog.ekutivasolutions.co.mz" target="_blank" rel="noopener">blog.ekutivasolutions.co.mz</a></li>
         <!-- Add a public email, then delete the `hidden` attribute on the next line. -->
         <li hidden><b>Email</b><a href="mailto:EMAIL@EXAMPLE.COM">EMAIL@EXAMPLE.COM</a></li>
       </ul>

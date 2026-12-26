@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monitor de Operações · Maizer Gomes</title>
+<meta name="description" content="A equipa de operações acompanha a plataforma bancária a partir do telemóvel e age sobre o que ficou preso.">
+<style>*{box-sizing:border-box}body{margin:0;background:#f4f4f1;color:#111;font:17px/1.6 system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}header{background:#0000a8;color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:12px}header a{color:#fff}
+button{font:inherit;border:2px solid #fff;background:none;color:#fff;padding:2px 12px;cursor:pointer}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:56px 0 16px}.lead{font-size:21px;color:#444;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:36px 0}
+.box{background:#fff;border:2px solid #111;border-top:8px solid #0000a8;padding:20px}.box h2{font-size:20px;margin:0 0 8px}.box p{margin:0}
+.note{color:#555}.button{display:inline-block;background:#111;color:#fff;padding:12px 22px;margin:8px 12px 8px 0;font-weight:700;text-decoration:none}
+.button.soon{background:#fff;color:#555;border:2px dashed #777}footer{margin-top:56px;padding:28px 0;border-top:2px solid #111}</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../../#projects" data-en="← Maizer Gomes">← Maizer Gomes</a><button id="lang" type="button">English</button></div></header>
+<main class="wrap">
+<h1 data-en="Operations Monitor">Monitor de Operações</h1>
+<p class="lead" data-en="The operations team follows the banking platform from a phone and acts on what is stuck.">A equipa de operações acompanha a plataforma bancária a partir do telemóvel e age sobre o que ficou preso.</p>
+<div class="grid"><div class="box"><h2 data-en="Platform health">Saúde da plataforma</h2><p data-en="What is working and what failed is visible at once. An error is never shown as healthy.">Vê-se de imediato o que está a funcionar e o que falhou. Um erro nunca aparece disfarçado de normalidade.</p></div><div class="box"><h2 data-en="Act on pending items">Acção em itens pendentes</h2><p data-en="Pending interbank items, message resends and workflow review.">Pagamentos interbancários pendentes, reenvio de mensagens e revisão de fluxos de trabalho.</p></div><div class="box"><h2 data-en="Same permissions">As mesmas permissões</h2><p data-en="Each user sees and does only what they already could in the back office.">Cada utilizador só vê e faz o que já podia no back office.</p></div><div class="box"><h2 data-en="Protected access">Acesso protegido</h2><p data-en="Secure session on the device, with passkey support.">Sessão segura no dispositivo, com suporte a chaves de acesso.</p></div></div>
+<p class="note" data-en="A Thembani Digital Financial Services project, where I am Chief Technology Officer.">Projecto da Thembani Digital Financial Services, onde sou Director de Tecnologia.</p>
+
+</main>
+<footer><div class="wrap">© 2026 Maizer Gomes · <a href="https://www.linkedin.com/in/maizergomes" target="_blank" rel="noopener">LinkedIn</a></div></footer>
+<script>const n=[...document.querySelectorAll('[data-en]')];n.forEach(e=>e.dataset.pt=e.textContent);
+const b=document.getElementById('lang');function show(l){document.documentElement.lang=l;n.forEach(e=>e.textContent=e.dataset[l]);b.textContent=l==='pt'?'English':'Português'}
+b.onclick=()=>{const l=document.documentElement.lang==='pt'?'en':'pt';localStorage.setItem('lang',l);show(l)};
+if(localStorage.getItem('lang')==='en')show('en');</script>
+</body>
+</html>
