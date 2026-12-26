@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<!-- Temporary troll. Replace with art made from Dante's drawing. -->
+<g stroke="#2f3d2a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="300" cy="560" rx="200" ry="28" fill="#000" opacity=".25" stroke="none"/>
+<path d="M205 500v55h75v-45M320 510v45h75v-55" fill="#6f8f55"/>
+<path d="M140 380C90 420 80 470 105 500c25 20 55 0 55-30l25-60M460 380c50 30 70 70 55 105-20 25-55 15-60-15l-35-65" fill="#7fa362"/>
+<path d="M300 180c-115 0-175 100-175 205 0 95 70 145 175 145s175-50 175-145c0-105-60-205-175-205z" fill="#8cb36c"/>
+<ellipse cx="300" cy="430" rx="95" ry="70" fill="#b9d29a" stroke="none"/>
+<path d="M165 165L75 120c0 60 30 100 90 105M435 165l90-45c0 60-30 100-90 105" fill="#8cb36c"/>
+<ellipse cx="300" cy="205" rx="150" ry="130" fill="#8cb36c"/>
+<path d="M205 100c10-40 45-45 55-20 10-45 65-50 75-5 20-30 65-15 60 30-60-30-130-30-190-5z" fill="#5b4636"/>
+<circle cx="245" cy="180" r="34" fill="#fff"/><circle cx="355" cy="180" r="34" fill="#fff"/>
+<circle cx="252" cy="186" r="15" fill="#2f3d2a" stroke="none"/><circle cx="348" cy="186" r="15" fill="#2f3d2a" stroke="none"/>
+<circle cx="258" cy="180" r="5" fill="#fff" stroke="none"/><circle cx="354" cy="180" r="5" fill="#fff" stroke="none"/>
+<ellipse cx="300" cy="232" rx="32" ry="24" fill="#6f8f55"/>
+<path d="M225 265q75 60 150 0" fill="none"/>
+<path d="M248 282l10-28 16 37M352 282l-10-28-16 37" fill="#fff" stroke-width="6"/>
+</g>
+</svg>

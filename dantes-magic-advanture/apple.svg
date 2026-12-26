@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<!-- Temporary art. Replace with Dante's drawing. -->
+<g stroke="#5a1f17" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="300" cy="330" r="250" fill="#ffe27a" opacity=".3" stroke="none"/>
+<path d="M300 205c-60-55-185-35-185 105 0 130 90 235 140 235 20 0 25-12 45-12s25 12 45 12c50 0 140-105 140-235 0-140-125-160-185-105z" fill="#d8392b"/>
+<path d="M300 205q-5-70 35-110" fill="none" stroke="#6b4a2b" stroke-width="22"/>
+<path d="M325 140q70-70 130-20-55 70-130 20z" fill="#5f9b3e"/>
+<ellipse cx="200" cy="300" rx="28" ry="55" fill="#fff" opacity=".35" stroke="none" transform="rotate(25 200 300)"/>
+</g>
+</svg>

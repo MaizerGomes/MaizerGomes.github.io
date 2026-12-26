@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dante's Magic Advanture · jogo para telemóvel</title>
+<meta name="description" content="Um livro-jogo para crianças, criado em família pelo Dante: toca nas personagens, ouve a história e devolve a luz a Oakhaven. Em preparação para Android e iPhone.">
+<meta property="og:title" content="Dante's Magic Advanture">
+<meta property="og:description" content="Um livro-jogo para crianças, criado em família pelo Dante.">
+<meta property="og:image" content="https://maizergomes.ekutiva.co.mz/dantes-magic-advanture/hero.jpg">
+<link rel="icon" href="lantern.svg" type="image/svg+xml">
+<style>
+:root{--paper:#fdf7e8;--ink:#382b31;--brick:#a34e30;--line:#e6d3ab;--soft:#8b6454}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+html[lang="pt-PT"] [lang="en"],html[lang="en"] [lang="pt"]{display:none}
+a{color:var(--brick)}
+main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{min-height:78vh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:20px;background:url(hero.jpg) center/cover;position:relative}
+.lang{position:absolute;top:16px;right:16px;font:inherit;background:var(--paper);border:2px solid var(--line);border-radius:12px;padding:8px 16px;cursor:pointer;color:var(--ink)}
+.card{background:var(--paper);border:2px solid var(--line);border-radius:24px;padding:24px 28px;max-width:620px;text-align:center}
+h1{font-size:clamp(34px,8vw,58px);line-height:1.05;margin:0 0 12px}
+h2{font-size:30px;margin:64px 0 16px;text-align:center}
+.kicker{color:var(--brick);font-weight:700;letter-spacing:.08em;font-size:14px;text-transform:uppercase}
+.badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.badge{border:2px dashed var(--soft);border-radius:12px;padding:8px 16px;color:var(--soft);font-size:16px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
+figure{margin:0;text-align:center}
+figure img{width:100%;height:auto;border-radius:24px;border:6px solid var(--ink);display:block}
+figcaption{margin-top:8px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:16px}
+.grid div{background:#fffaf0;border:2px solid var(--line);border-radius:18px;padding:18px 20px}
+.grid h3{margin:0 0 4px;font-size:20px}.grid p{margin:0}
+.cast{display:flex;justify-content:center;align-items:flex-end;gap:5vw;flex-wrap:wrap}
+.cast img{width:clamp(90px,18vw,160px);height:auto;animation:breathe 2.6s ease-in-out infinite;transform-origin:bottom}
+@keyframes breathe{50%{transform:scale(.985,1.03)}}
+@media (prefers-reduced-motion:reduce){.cast img{animation:none}}
+footer{margin-top:64px;padding-bottom:40px;text-align:center;color:var(--soft);font-size:16px}
+</style>
+</head>
+<body>
+<header>
+  <button class="lang" type="button" id="lang"><span lang="pt">English</span><span lang="en">Português</span></button>
+  <div class="card">
+    <div class="kicker"><span lang="pt">Um livro-jogo para telemóvel</span><span lang="en">A storybook game for phones</span></div>
+    <h1>Dante's Magic Advanture</h1>
+    <p><span lang="pt">A lanterna de Oakhaven apagou-se. Atravessa a floresta, segue o rio e descobre quem mora atrás da cascata.</span><span lang="en">Oakhaven's lantern has gone dark. Cross the forest, follow the river and find out who lives behind the waterfall.</span></p>
+    <div class="badges">
+      <span class="badge"><span lang="pt">Android: em preparação</span><span lang="en">Android: in the works</span></span>
+      <span class="badge"><span lang="pt">iPhone: mais tarde</span><span lang="en">iPhone: later</span></span>
+    </div>
+  </div>
+</header>
+<main>
+  <h2><span lang="pt">Quem vais encontrar</span><span lang="en">Who you will meet</span></h2>
+  <div class="cast">
+    <img src="wise-man.svg" alt="O Sábio / The Wise Man" width="600" height="600">
+    <img src="apple.svg" alt="Uma maçã / An apple" width="600" height="600">
+    <img src="troll.svg" alt="O troll / The troll" width="600" height="600">
+    <img src="lantern.svg" alt="A lanterna / The lantern" width="300" height="300">
+  </div>
+
+  <h2><span lang="pt">Como se joga</span><span lang="en">How to play</span></h2>
+  <div class="grid">
+    <div><h3><span lang="pt">Toca na imagem</span><span lang="en">Tap the picture</span></h3><p><span lang="pt">Fala com o Sábio, apanha a maçã, conversa com o troll.</span><span lang="en">Talk to the Wise Man, pick up the apple, chat with the troll.</span></p></div>
+    <div><h3><span lang="pt">Ouve a história</span><span lang="en">Hear the story</span></h3><p><span lang="pt">Em português ou inglês, lida pela voz do telemóvel.</span><span lang="en">In Portuguese or English, read by the phone's voice.</span></p></div>
+    <div><h3><span lang="pt">Gentil ou corajoso</span><span lang="en">Kind or brave</span></h3><p><span lang="pt">Podes fazer um amigo ou levantar o escudo. Perder não assusta: voltas a casa e tentas de novo.</span><span lang="en">Make a friend or raise your shield. Losing is gentle: you go home and try again.</span></p></div>
+    <div><h3><span lang="pt">Mapa, mochila e autocolantes</span><span lang="en">Map, backpack and stickers</span></h3><p><span lang="pt">Vê onde estás, o que levas e o que já conquistaste.</span><span lang="en">See where you are, what you carry and what you have earned.</span></p></div>
+  </div>
+
+  <h2><span lang="pt">Espreita</span><span lang="en">Take a peek</span></h2>
+  <div class="shots">
+    <figure><img src="village.jpg" alt="A aldeia de Oakhaven / Oakhaven village" width="450" height="1000" loading="lazy"><figcaption><span lang="pt">A aldeia</span><span lang="en">The village</span></figcaption></figure>
+    <figure><img src="cave.jpg" alt="O troll na gruta / The troll in the cave" width="450" height="1000" loading="lazy"><figcaption><span lang="pt">A gruta escondida</span><span lang="en">The hidden cave</span></figcaption></figure>
+    <figure><img src="map.jpg" alt="O mapa / The map" width="450" height="1000" loading="lazy"><figcaption><span lang="pt">O mapa</span><span lang="en">The map</span></figcaption></figure>
+    <figure><img src="stickers.jpg" alt="Os autocolantes / The stickers" width="450" height="1000" loading="lazy"><figcaption><span lang="pt">Os autocolantes</span><span lang="en">The stickers</span></figcaption></figure>
+  </div>
+
+  <h2><span lang="pt">Para os pais</span><span lang="en">For parents</span></h2>
+  <p><span lang="pt">Sem anúncios, contas ou compras. O jogo não pede acesso à internet e guarda o progresso no próprio telemóvel. A voz que lê a história é a do telemóvel, que pode precisar de ser descarregada nas definições.</span><span lang="en">No ads, accounts or purchases. The game does not ask for internet access and keeps progress on the phone. The reading voice is the phone's own, which may need downloading in its settings.</span></p>
+  <p><span lang="pt">As personagens que vês são provisórias: os desenhos do Dante vêm a caminho.</span><span lang="en">The characters you see are placeholders: Dante's own drawings are on the way.</span></p>
+  <p><span lang="pt">Tudo começou num jogo de terminal: </span><span lang="en">It all started as a terminal game: </span><a href="https://maizergomes.ekutiva.co.mz/magicadvanture/">Magic Adventure</a>.</p>
+</main>
+<footer>
+  <span lang="pt">Criado pelo Dante e Maizer · eKutiva Solutions</span><span lang="en">Created by Dante and Maizer · eKutiva Solutions</span><br>
+  <a href="https://maizergomes.ekutiva.co.mz/">Maizer Gomes</a>
+</footer>
+<script>
+const set = l => { document.documentElement.lang = l; try { localStorage.setItem('lang', l) } catch {} };
+let saved; try { saved = localStorage.getItem('lang') } catch {}
+if (saved === 'en' || (!saved && !navigator.language.startsWith('pt'))) set('en');
+document.getElementById('lang').onclick = () => set(document.documentElement.lang === 'en' ? 'pt-PT' : 'en');
+</script>
+</body>
+</html>
