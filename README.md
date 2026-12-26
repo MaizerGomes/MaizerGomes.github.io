@@ -35,6 +35,8 @@ Engineering background that keeps strategy realistic: PHP, Laravel, TypeScript, 
 - **eKuSchool**: academic management for schools and universities, with portals for teachers, students and guardians
 - **MaeBiz**: a super app for mothers balancing family, work and business
 - **Youth Games access control & results** for the regional games in Maputo, December 2026
+- **[eKuEvents](https://maizergomes.ekutiva.co.mz/ekuevents/)**: badges, event services, live results and a public website
+- **[Colour Hunt](https://maizergomes.ekutiva.co.mz/colour-hunt/)**: a colour and word game for children and families
 - Open source for fun: [madzi-cli](https://github.com/MaizerGomes) (water invoices from the terminal) and Magic Adventure (a terminal RPG in Go)
 
 ## Elsewhere
@@ -81,6 +83,8 @@ Base de engenharia que mantém a estratégia realista: PHP, Laravel, TypeScript,
 - **eKuSchool**: gestão académica para escolas e universidades, com portais para docentes, estudantes e encarregados
 - **MaeBiz**: uma super app para mães que equilibram família, trabalho e negócio
 - **Controlo de acessos e resultados dos Jogos da Juventude** regionais em Maputo, Dezembro de 2026
+- **[eKuEvents](https://maizergomes.ekutiva.co.mz/ekuevents/)**: crachás, serviços de eventos, resultados ao vivo e site público
+- **[Colour Hunt](https://maizergomes.ekutiva.co.mz/colour-hunt/)**: um jogo de cores e palavras para crianças e famílias
 - Código aberto por diversão: madzi-cli (facturas de água no terminal) e Magic Adventure (um RPG de terminal em Go)
 
 ### Noutros sítios
