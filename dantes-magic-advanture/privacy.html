@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidade · Dante's Magic Adventure</title>
+<link rel="icon" href="lantern.svg" type="image/svg+xml">
+<style>
+:root{--paper:#fdf7e8;--ink:#382b31;--brick:#a34e30;--line:#e6d3ab;--soft:#8b6454}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+html[lang="pt-PT"] [lang="en"],html[lang="en"] [lang="pt"]{display:none}
+a{color:var(--brick)}
+main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{min-height:78vh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:20px;background:url(hero.jpg) center/cover;position:relative}
+.lang{position:absolute;top:16px;right:16px;font:inherit;background:var(--paper);border:2px solid var(--line);border-radius:12px;padding:8px 16px;cursor:pointer;color:var(--ink)}
+.card{background:var(--paper);border:2px solid var(--line);border-radius:24px;padding:24px 28px;max-width:620px;text-align:center}
+h1{font-size:clamp(34px,8vw,58px);line-height:1.05;margin:0 0 12px}
+h2{font-size:30px;margin:64px 0 16px;text-align:center}
+.kicker{color:var(--brick);font-weight:700;letter-spacing:.08em;font-size:14px;text-transform:uppercase}
+.badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.badge{border:2px dashed var(--soft);border-radius:12px;padding:8px 16px;color:var(--soft);font-size:16px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
+figure{margin:0;text-align:center}
+figure img{width:100%;height:auto;border-radius:24px;border:6px solid var(--ink);display:block}
+figcaption{margin-top:8px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:16px}
+.grid div{background:#fffaf0;border:2px solid var(--line);border-radius:18px;padding:18px 20px}
+.grid h3{margin:0 0 4px;font-size:20px}.grid p{margin:0}
+.cast{display:flex;justify-content:center;align-items:flex-end;gap:5vw;flex-wrap:wrap}
+.cast img{width:clamp(90px,18vw,160px);height:auto;animation:breathe 2.6s ease-in-out infinite;transform-origin:bottom}
+@keyframes breathe{50%{transform:scale(.985,1.03)}}
+@media (prefers-reduced-motion:reduce){.cast img{animation:none}}
+footer{margin-top:64px;padding-bottom:40px;text-align:center;color:var(--soft);font-size:16px}
+</style>
+</head>
+<body>
+<main style="max-width:700px;position:relative;padding-top:72px">
+  <button class="lang" type="button" id="lang"><span lang="pt">English</span><span lang="en">Português</span></button>
+  <h1><span lang="pt">Política de privacidade</span><span lang="en">Privacy policy</span></h1>
+  <p><span lang="pt">Esta política é sobre o jogo para telemóvel Dante's Magic Adventure, da eKutiva Solutions. Em resumo: não há anúncios, contas, compras nem rastreio, e só o jogo em família usa a internet.</span><span lang="en">This policy covers the phone game Dante's Magic Adventure, by eKutiva Solutions. In short: there are no ads, accounts, purchases or tracking, and only family play uses the internet.</span></p>
+  <h2><span lang="pt">O que fica no telemóvel</span><span lang="en">What stays on the phone</span></h2>
+  <p><span lang="pt">O nome escolhido para o herói, o progresso, as definições, os desenhos, as gravações de sons e o código de família ficam guardados no próprio telemóvel. Podem ser incluídos na cópia de segurança do telemóvel, se a tiveres ligada. Ao desinstalar o jogo, são apagados do telemóvel.</span><span lang="en">The hero's name, progress, settings, drawings, sound recordings and the family code are stored on the phone itself. They may be included in the phone's own backup, if you have it turned on. Uninstalling the game removes them from the phone.</span></p>
+  <h2><span lang="pt">Câmara e microfone</span><span lang="en">Camera and microphone</span></h2>
+  <p><span lang="pt">A câmara serve para encontrar coisas reais para a história. As imagens são analisadas no telemóvel, não são enviadas. O microfone serve para gravar os teus próprios sons, que ficam no telemóvel. O jogo pede autorização antes de usar qualquer um dos dois.</span><span lang="en">The camera is used to find real things for the story. Pictures are looked at on the phone and are not sent anywhere. The microphone is used to record your own sounds, which stay on the phone. The game asks for permission before using either.</span></p>
+  <h2><span lang="pt">Jogo em família</span><span lang="en">Family play</span></h2>
+  <p><span lang="pt">Só funciona depois de alguém criar ou escrever um código de família. A partir daí, o nosso serviço recebe: o código, um identificador aleatório do telemóvel, o lugar do jogo onde estás e a frase pronta que escolheres. O serviço guarda o código e o identificador apenas em forma codificada, e mostra-te à família com um nome inventado. O teu nome, textos, imagens e sons nunca são enviados.</span><span lang="en">It only works after someone creates or types in a family code. From then on our service receives: the code, a random identifier for the phone, the place in the game where you are and the ready-made phrase you pick. The service keeps the code and identifier only in scrambled (hashed) form, and shows you to your family under a made-up name. Your name, text, pictures and sounds are never sent.</span></p>
+  <p><span lang="pt">A presença deixa de ser guardada ao fim de cerca de 2 minutos sem jogar, e as frases ao fim de cerca de 10 minutos; a limpeza é feita na utilização seguinte do serviço. Como em qualquer ligação à internet, o serviço também vê o endereço IP, que usa apenas para limitar abusos e apaga ao fim de cerca de 2 dias. O serviço está alojado na Cloudflare. Quem tiver o teu código de família pode ver-te, por isso partilha-o só com a família.</span><span lang="en">Your presence is dropped after about 2 minutes of not playing, and phrases after about 10 minutes; the clean-up happens the next time the service is used. As with any internet connection, the service also sees your IP address, which it uses only to limit abuse and deletes after about 2 days. The service is hosted on Cloudflare. Anyone who has your family code can see you, so share it only with family.</span></p>
+  <p><span lang="pt">Para parar, escolhe «Sair da família»: o jogo deixa de enviar o que quer que seja.</span><span lang="en">To stop, choose “Leave family”: the game then sends nothing at all.</span></p>
+  <h2><span lang="pt">Crianças</span><span lang="en">Children</span></h2>
+  <p><span lang="pt">O jogo é feito para crianças. O código de família deve ser criado ou escrito por um adulto.</span><span lang="en">The game is made for children. A family code should be created or typed in by an adult.</span></p>
+  <h2><span lang="pt">Contacto e alterações</span><span lang="en">Contact and changes</span></h2>
+  <p><span lang="pt">Dúvidas ou pedidos: </span><span lang="en">Questions or requests: </span><a href="mailto:maizer.gomes@ekutivasolutions.com">maizer.gomes@ekutivasolutions.com</a></p>
+  <p><span lang="pt">Se o jogo passar a tratar os dados de outra forma, esta página é actualizada. Última actualização: 27 de Dezembro de 2026.</span><span lang="en">If the game starts handling data differently, this page is updated. Last updated: 27 December 2026.</span></p>
+</main>
+<footer>
+  <a href="./">Dante's Magic Adventure</a> · eKutiva Solutions
+</footer>
+<script>
+const set = l => { document.documentElement.lang = l; try { localStorage.setItem('lang', l) } catch {} };
+let saved; try { saved = localStorage.getItem('lang') } catch {}
+if (saved === 'en' || (!saved && !navigator.language.startsWith('pt'))) set('en');
+document.getElementById('lang').onclick = () => set(document.documentElement.lang === 'en' ? 'pt-PT' : 'en');
+</script>
+</body>
+</html>
