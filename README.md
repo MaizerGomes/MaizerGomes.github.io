@@ -36,6 +36,7 @@ Engineering background that keeps strategy realistic: PHP, Laravel, TypeScript, 
 - **MaeBiz**: a super app for mothers; I led new features, the iOS launch and management of the existing product
 - **Youth Games access control & results** for the regional games in Maputo, December 2026
 - **[eKuEvents](https://maizergomes.ekutiva.co.mz/ekuevents/)**: badges, event services, live results and a public website
+- **[eKutiva USSD](https://maizergomes.ekutiva.co.mz/ussd/)**: USSD as a service, with a portal and an API where companies manage their own USSD menus
 - **[Colour Hunt](https://maizergomes.ekutiva.co.mz/colour-hunt/)**: a colour and word game for children and families
 - Open source for fun: [madzi-cli](https://github.com/MaizerGomes) (water invoices from the terminal) and Magic Adventure (a terminal RPG in Go)
 
@@ -84,6 +85,7 @@ Base de engenharia que mantém a estratégia realista: PHP, Laravel, TypeScript,
 - **MaeBiz**: uma super app para mães; liderei novas funcionalidades, o lançamento em iOS e a gestão de um produto já existente
 - **Controlo de acessos e resultados dos Jogos da Juventude** regionais em Maputo, Dezembro de 2026
 - **[eKuEvents](https://maizergomes.ekutiva.co.mz/ekuevents/)**: crachás, serviços de eventos, resultados ao vivo e site público
+- **[eKutiva USSD](https://maizergomes.ekutiva.co.mz/ussd/)**: USSD como serviço, com portal e API para as empresas gerirem os seus próprios menus USSD
 - **[Colour Hunt](https://maizergomes.ekutiva.co.mz/colour-hunt/)**: um jogo de cores e palavras para crianças e famílias
 - Código aberto por diversão: madzi-cli (facturas de água no terminal) e Magic Adventure (um RPG de terminal em Go)
 
