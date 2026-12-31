@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eKutiva USSD · Menus USSD geridos por si, com portal e API</title>
+<meta name="description" content="USSD como serviço da eKutiva Solutions: ligação directa às operadoras móveis em Moçambique, um portal para criar, testar e publicar menus, e uma API REST para integrar com os seus sistemas.">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="./"><img src="img/mark.svg" width="38" height="38" alt=""><span>eKutiva <b>USSD</b></span></a><span class="links"><a href="#como" data-en="How it works">Como funciona</a><a href="#portal" data-en="Portal">Portal</a><a href="#api" data-en="API">API</a><a href="#seguranca" data-en="Security">Segurança</a><a href="#perguntas" data-en="Questions">Perguntas</a></span><button id="lang" type="button">English</button></nav></header>
+<main>
+
+<section class="hero"><div class="wrap">
+<div>
+<h1 data-en="Change your USSD menus without waiting for developers.">Mude os seus menus USSD sem esperar por programadores.</h1>
+<p class="lead" data-en="eKutiva connects your company's short code to the mobile operators and gives you a portal and an API to build, test and publish the menus. Your customers use them on any phone, with no Internet.">A eKutiva liga o código curto da sua empresa às operadoras móveis e dá-lhe um portal e uma API para criar, testar e publicar os menus. Os seus clientes usam-nos em qualquer telemóvel, sem Internet.</p>
+<a class="button" href="#contacto" data-en="Talk to us">Falar connosco</a><a class="button ghost" href="#api" data-en="See the API">Ver a API</a>
+<ul class="facts"><li data-en="Any phone">Qualquer telemóvel</li><li data-en="No mobile data">Sem dados móveis</li><li data-en="Direct link to the operators">Ligação directa às operadoras</li></ul>
+</div>
+<div>
+<div class="phone" aria-label="Simulador de um menu USSD de exemplo" role="group">
+<div class="speaker"></div>
+<div class="screen">
+<div class="op"><span>USSD</span><span id="sim-code">*000#</span></div>
+<pre id="sim-text" aria-live="polite"></pre>
+<label><span aria-hidden="true">&gt;</span><input id="sim-input" inputmode="numeric" autocomplete="off" maxlength="12" aria-label="Resposta"></label>
+</div>
+<div class="soft"><button class="call" id="sim-send" type="button" data-en="Call">Ligar</button><button class="end" id="sim-end" type="button" data-en="End">Terminar</button></div>
+<div class="keys" id="sim-keys"></div>
+</div>
+<p class="sample" data-en="Sample menu. The code, events and prices are made up.">Menu de exemplo. O código, os eventos e os preços são fictícios.</p>
+</div>
+</div></section>
+
+<section class="band" id="como"><div class="wrap">
+<h2 data-en="From your code to a live menu">Do seu código ao menu em produção</h2>
+<p class="lead" data-en="The short code is yours. We connect it, you build the menus.">O código curto é seu. Nós ligamo-lo, a sua equipa monta os menus.</p>
+<ol class="steps">
+<li><h3 data-en="Get your short code">Obtenha o seu código curto</h3><p data-en="You arrange the code with the operators. We can advise along the way, and the code always stays yours.">Trata do código junto das operadoras. Podemos aconselhar no processo, e o código fica sempre seu.</p></li>
+<li><h3 data-en="We connect it">Nós ligamos o código</h3><p data-en="We ask each operator to route your code to our platform and keep a record of where it stands with each one.">Pedimos a cada operadora que encaminhe o código para a nossa plataforma e registamos em que ponto está em cada uma.</p></li>
+<li><h3 data-en="Build and test">Crie e teste</h3><p data-en="Build the menus in the portal or through the API, try them in the simulator, then on real phones, limited to your test numbers.">Monte os menus no portal ou pela API, experimente-os no simulador e depois em telemóveis reais, só com os seus números de teste.</p></li>
+<li><h3 data-en="Publish and follow">Publique e acompanhe</h3><p data-en="Go live when you are ready and see sessions, drop-offs and response times.">Ponha o menu em produção quando estiver pronto e veja as sessões, as desistências e os tempos de resposta.</p></li>
+</ol>
+<p class="note" data-en="We connect directly to each mobile operator in Mozambique, with no intermediary. Check with us which operators are available for your code.">Ligamo-nos directamente a cada operadora móvel em Moçambique, sem intermediários. Confirme connosco as operadoras disponíveis para o seu código.</p>
+</div></section>
+
+<section id="portal"><div class="wrap cols">
+<div>
+<h2 data-en="A portal for the people who know the business">Um portal para quem conhece o negócio</h2>
+<p class="lead" data-en="Marketing, customer service or operations change a menu without opening a ticket with the developers.">O marketing, o atendimento ou as operações alteram um menu sem abrir um pedido aos programadores.</p>
+<ul class="list">
+<li><b data-en="Visual builder">Construtor visual</b><span data-en="Screens and options linked like a map, with a character count per screen and warnings for screens with no way out.">Ecrãs e opções ligados como um mapa, com contador de caracteres por ecrã e avisos de ecrãs sem saída.</span></li>
+<li><b data-en="Simulator">Simulador</b><span data-en="A phone on screen to walk through the menu before you publish it.">Um telemóvel no ecrã para percorrer o menu antes de o publicar.</span></li>
+<li><b data-en="Versions and approval">Versões e aprovação</b><span data-en="Every publish is a version. You can require a second person to approve and go back to the previous one at once.">Cada publicação é uma versão. Pode exigir a aprovação de uma segunda pessoa e voltar à anterior num instante.</span></li>
+<li><b data-en="Analytics">Análise</b><span data-en="Sessions per day, where people give up and response times, by operator.">Sessões por dia, onde as pessoas desistem e tempos de resposta, por operadora.</span></li>
+<li><b data-en="Users and roles">Utilizadores e papéis</b><span data-en="Editor, approver, analyst and billing, each seeing only what they need.">Editor, aprovador, analista e facturação, cada um vê apenas o que precisa.</span></li>
+</ul>
+</div>
+<div class="builder" aria-label="Exemplo do construtor de menus">
+<div class="bar"><span data-en="Service: Tickets">Serviço: Bilhetes</span><span><span class="chip live" data-en="v4 live">v4 em produção</span> <span class="chip" data-en="v5 in test">v5 em teste</span></span></div>
+<ol class="flow">
+<li><span data-en="Main menu">Menu inicial</span><small data-en="Menu with 3 options">Menu com 3 opções</small></li>
+<li><span data-en="Choose the event">Escolher o evento</span><small data-en="Menu, list from your system">Menu, lista vinda do seu sistema</small></li>
+<li><span data-en="How many tickets">Quantos bilhetes</span><small data-en="Input, a number from 1 to 5">Entrada, um número de 1 a 5</small></li>
+<li class="dyn"><span data-en="Payment">Pagamento</span><small data-en="Calls your server, with a fallback message">Chama o seu servidor, com mensagem alternativa</small></li>
+<li class="end"><span data-en="End">Fim</span><small data-en="The mobile wallet asks the customer for the PIN">A carteira móvel pede o PIN ao cliente</small></li>
+</ol>
+<p class="lint" data-en="Check: no errors, 1 warning: one screen has no English text yet.">Validação: sem erros, 1 aviso: um ecrã ainda não tem texto em inglês.</p>
+</div>
+</div></section>
+
+<section class="dark" id="api"><div class="wrap cols">
+<div>
+<h2 data-en="An API for the people who code">Uma API para quem programa</h2>
+<p class="lead" data-en="Anything the portal does, the API does too. The portal is simply its first client.">Tudo o que o portal faz, a API também faz. O portal é apenas o primeiro cliente dela.</p>
+<ul class="list">
+<li><b data-en="REST and JSON">REST e JSON</b><span data-en="Versioned under /v1 and described in OpenAPI 3.1, so you can generate your own client.">Versionada em /v1 e descrita em OpenAPI 3.1, para gerar o seu próprio cliente.</span></li>
+<li><b data-en="OAuth 2.0 access">Acesso por OAuth 2.0</b><span data-en="Client credentials with short-lived tokens and permissions per resource.">Credenciais de cliente com tokens de curta duração e permissões por recurso.</span></li>
+<li><b data-en="Screens with live data">Ecrãs com dados reais</b><span data-en="The platform calls your server to show, say, a customer's tickets, with HMAC-signed requests.">A plataforma chama o seu servidor para mostrar, por exemplo, os bilhetes de um cliente, com pedidos assinados por HMAC.</span></li>
+<li><b data-en="Events for your system">Eventos para o seu sistema</b><span data-en="Session completed, menu published, your server failing: sent to you and retried.">Sessão concluída, menu publicado, o seu servidor a falhar: enviados para si e repetidos.</span></li>
+<li><b data-en="Safe editing">Edição segura</b><span data-en="ETag so two editors never overwrite each other, and an idempotency key on every POST.">ETag para que dois editores nunca se sobreponham, e chave de idempotência em cada POST.</span></li>
+</ul>
+</div>
+<div class="code">
+<button class="copy" id="copy" type="button" data-en="Copy">Copiar</button>
+<pre id="code-sample"><span class="c"># Publicar o rascunho como nova versão (vai para teste)</span>
+<span class="k">POST</span> /v1/services/{id}/versions
+Authorization: Bearer &lt;token&gt;
+Idempotency-Key: 6f1c2a90-4d7e
+Content-Type: application/json
+
+{ "note": "Nova data do concerto" }
+
+<span class="c"># Resposta</span>
+<span class="k">201</span> Created
+{ "number": 5, "environment": "sandbox" }
+
+<span class="c"># Passar a versão 5 para produção</span>
+<span class="k">POST</span> /v1/services/{id}/deployments
+{ "environment": "live", "version": 5 }</pre>
+</div>
+</div></section>
+
+<section id="usos"><div class="wrap">
+<h2 data-en="What companies use it for">Para que serve</h2>
+<p class="lead" data-en="Anything a customer needs to do in a few screens, from any phone.">Tudo o que um cliente precisa de fazer em poucos ecrãs, em qualquer telemóvel.</p>
+<div class="uses">
+<div><h3 data-en="Events and tickets">Eventos e bilhetes</h3><p data-en="Buy a ticket, confirm attendance, see your tickets.">Comprar um bilhete, confirmar presença, ver os seus bilhetes.</p></div>
+<div><h3 data-en="Banks and microfinance">Bancos e microfinanças</h3><p data-en="Balance, mini statement, credit requests and agent menus.">Saldo, mini-extracto, pedidos de crédito e menus para agentes.</p></div>
+<div><h3 data-en="Mobile wallet payments">Pagamentos com carteira móvel</h3><p data-en="The request goes to the customer's wallet, which asks for the PIN.">O pedido segue para a carteira do cliente, que lhe pede o PIN.</p></div>
+<div><h3 data-en="Schools">Escolas</h3><p data-en="Marks, fees and notices for parents without smartphones.">Notas, propinas e avisos para encarregados sem smartphone.</p></div>
+<div><h3 data-en="Surveys and data collection">Inquéritos e recolha de dados</h3><p data-en="Short questions answered with the keypad, results in the portal.">Perguntas curtas respondidas com o teclado, resultados no portal.</p></div>
+<div><h3 data-en="Customer service">Atendimento</h3><p data-en="Request a call back or check the status of a request.">Pedir que lhe liguem ou ver o estado de um pedido.</p></div>
+</div>
+</div></section>
+
+<section class="trust" id="seguranca"><div class="wrap cols">
+<p class="big" data-en="We carry sessions. We never hold money or wallet PINs.">Transportamos sessões. Não guardamos dinheiro nem PINs de carteira.</p>
+<ul class="list">
+<li><b data-en="Payments stay with the licensed party">Os pagamentos ficam com quem tem licença</b><span data-en="The bank or mobile wallet executes the payment and asks the customer for the PIN.">O banco ou a carteira móvel executa o pagamento e pede o PIN ao cliente.</span></li>
+<li><b data-en="Each company sees only its own data">Cada empresa vê apenas os seus dados</b><span data-en="Data separated by client, and phone numbers protected in the statistics.">Dados separados por cliente e números de telefone protegidos nas estatísticas.</span></li>
+<li><b data-en="Your customers' data is yours">Os dados dos seus clientes são seus</b><span data-en="We act on your behalf, under a data processing agreement, and return the data if you leave.">Actuamos em seu nome, com um acordo de tratamento de dados, e devolvemos os dados se sair.</span></li>
+<li><b data-en="A full audit trail">Registo de auditoria completo</b><span data-en="Every sign-in, publish, approval and rollback is recorded.">Cada entrada, publicação, aprovação e reversão fica registada.</span></li>
+<li><b data-en="Ready for banks">Preparado para bancos</b><span data-en="Outsourcing, audit and exit clauses in line with Banco de Moçambique Aviso n.º 2/GBM/2024.">Cláusulas de subcontratação, auditoria e saída em linha com o Aviso n.º 2/GBM/2024 do Banco de Moçambique.</span></li>
+</ul>
+</div></section>
+
+<section id="perguntas"><div class="wrap faq">
+<h2 data-en="Questions">Perguntas</h2>
+<details><summary data-en="Do I need my own short code?">Preciso de um código curto próprio?</summary><p data-en="Yes. Each company gets its code from the operators and we set up the routing. If you ever leave, the code is still yours.">Sim. Cada empresa obtém o seu código junto das operadoras e nós configuramos o encaminhamento. Se um dia sair, o código continua a ser seu.</p></details>
+<details><summary data-en="Which operators does it work with?">Com que operadoras funciona?</summary><p data-en="We connect directly to the mobile operators in Mozambique, with no intermediary. Tell us where your code is and we confirm what each operator needs.">Ligamo-nos directamente às operadoras móveis em Moçambique, sem intermediários. Diga-nos onde está o seu código e confirmamos o que cada operadora pede.</p></details>
+<details><summary data-en="Do my customers need a smartphone or the Internet?">Os meus clientes precisam de smartphone ou de Internet?</summary><p data-en="No. USSD works on any phone, including the simplest ones, with no mobile data.">Não. O USSD funciona em qualquer telemóvel, incluindo os mais simples, sem dados móveis.</p></details>
+<details><summary data-en="Can a screen show data from my own system?">Um ecrã pode mostrar dados do meu sistema?</summary><p data-en="Yes. A screen can call your server, for example to show the balance or the tickets of the person dialling. If your server is slow, the fallback message you set is shown.">Sim. Um ecrã pode chamar o seu servidor, por exemplo para mostrar o saldo ou os bilhetes de quem marcou. Se o seu servidor demorar, aparece a mensagem alternativa que definir.</p></details>
+<details><summary data-en="What if I publish a menu with a mistake?">E se publicar um menu com um erro?</summary><p data-en="Go back to the previous version at once. Anyone halfway through a session finishes it on the version they started with.">Volta à versão anterior num instante. Quem estiver a meio de uma sessão termina-a na versão com que começou.</p></details>
+<details><summary data-en="Which languages can I use?">Que línguas posso usar?</summary><p data-en="Portuguese, plus any you add, such as English, Changana or Emakhuwa, as alternative texts for each screen.">Português e as que quiser acrescentar, como inglês, changana ou emakhuwa, em textos alternativos para cada ecrã.</p></details>
+<details><summary data-en="How much does it cost?">Quanto custa?</summary><p data-en="It depends on the operators and on the number of sessions. Talk to us and we will prepare a proposal.">Depende das operadoras e do número de sessões. Fale connosco e preparamos uma proposta.</p></details>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+<h2 data-en="Let us put your menu on the air">Vamos pôr o seu menu no ar</h2>
+<p class="lead" data-en="Tell us what your customers need to do by phone and which operators your code is on. We will prepare a demonstration with your own menu.">Diga-nos o que os seus clientes precisam de fazer pelo telemóvel e em que operadoras está o seu código. Preparamos uma demonstração com o seu próprio menu.</p>
+<a class="button" href="https://www.linkedin.com/in/maizergomes" data-en="Talk to us">Falar connosco</a>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 eKutiva Solutions, Maputo · <a href="https://www.linkedin.com/in/maizergomes">LinkedIn</a> · <a href="../">Maizer Gomes</a></div></footer>
+<script src="lang.js"></script>
+<script src="sim.js"></script>
+</body>
+</html>
